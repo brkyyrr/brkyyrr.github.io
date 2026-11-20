@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flou - KVKK Information Notice | Flou</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap">
+    <style>
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Inter', sans-serif; }
+body { background-color: #080808; color: white; line-height: 1.7; }
+body.lang-tr .en-content { display: none !important; }
+body.lang-en .tr-content { display: none !important; }
+nav { padding: 20px 40px; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #1a1a1a; gap: 12px; }
+.logo { font-weight: 800; font-size: 1.5rem; text-decoration: none; color: white; display: flex; align-items: center; gap: 10px; }
+.logo img { width: 36px; height: 36px; border-radius: 10px; }
+.nav-right { display: flex; align-items: center; gap: 20px; }
+.nav-links a { color: #888; text-decoration: none; font-size: 0.9rem; margin-left: 16px; }
+.nav-links a:hover { color: white; }
+.lang-btn { background: #1a1a1a; border: 1px solid #333; color: white; padding: 6px 14px; border-radius: 50px; cursor: pointer; font-weight: 600; font-size: 0.8rem; }
+.lang-btn:hover { background: white; color: black; }
+.content-container { max-width: 800px; margin: 60px auto; padding: 0 20px; }
+h1 { font-size: 2.3rem; font-weight: 800; margin-bottom: 10px; color: #fff; }
+.date { color: #666; font-size: 0.9rem; margin-bottom: 30px; display: block; }
+h2 { font-size: 1.4rem; font-weight: 700; margin-top: 35px; margin-bottom: 15px; color: #9FE1CB; border-left: 3px solid #9FE1CB; padding-left: 15px; scroll-margin-top: 20px; }
+p { color: #ccc; margin-bottom: 18px; font-size: 1.02rem; }
+ul { margin-left: 25px; margin-bottom: 20px; color: #ccc; }
+li { margin-bottom: 10px; }
+li strong, p strong { color: #fff; }
+a { color: #9FE1CB; }
+.box { background: #111; border: 1px solid #222; border-radius: 16px; padding: 16px 20px; margin: 16px 0 24px; color: #ddd; }
+footer { text-align: center; padding: 40px 20px; border-top: 1px solid #1a1a1a; color: #555; font-size: 0.85rem; margin-top: 60px; }
+@media (max-width: 600px) { nav { padding: 16px 16px; flex-wrap: wrap; } .nav-links { display: none; } h1 { font-size: 1.8rem; } }
+</style>
+</head>
+<body class="lang-tr">
+    <nav>
+        <a href="privacy-policy.html" class="logo"><img src="icon.png" alt="">Flou</a>
+        <div class="nav-right">
+            <span class="nav-links tr-content"><a href="aydinlatma.html">Kullanım Koşulları</a><a href="privacy-policy.html">Gizlilik</a><a href="kvkk.html">KVKK</a></span>
+            <span class="nav-links en-content"><a href="aydinlatma.html">Terms</a><a href="privacy-policy.html">Privacy</a><a href="kvkk.html">KVKK</a></span>
+            <button class="lang-btn" id="lang-toggle" onclick="toggleLanguage()">EN</button>
+        </div>
+    </nav>
+
+    <div class="content-container tr-content">
+        <h1>Flou - KVKK Aydınlatma Metni</h1>
+        <span class="date">Son güncelleme: 20 Kasım 2026</span>
+
+        <p>6698 sayılı Kişisel Verilerin Korunması Kanunu'nun 10. maddesi uyarınca hazırlanmıştır.</p>
+
+        <h2>Veri sorumlusu</h2>
+        <p>BYOnTheGo Software Studio · <a href="mailto:byonthecode@gmail.com">byonthecode@gmail.com</a></p>
+
+        <h2>İşlenmeyen veriler</h2>
+        <p>Videoların ve içlerindeki yüzler (yüz görüntüleri ve yüz tanıma için hesaplanan biyometrik nitelikteki vektörler) yalnızca senin cihazında, işlem süresince işlenir; tarafımıza aktarılmaz, kaydedilmez ve saklanmaz. Bu nedenle özel nitelikli kişisel veri (biyometrik veri) tarafımızca işlenmemektedir.</p>
+
+        <h2>İşlenen kişisel veriler, amaçlar ve hukuki sebepler</h2>
+        <ul>
+            <li><strong>Kimlik ve iletişim (isteğe bağlı hesap):</strong> ad, e-posta, kullanıcı kimliği, profil fotoğrafı bağlantısı. Amaç: hesabın oluşturulması ve yönetimi, Pro hakkının hesaba bağlanması, destek. Hukuki sebep: sözleşmenin kurulması ve ifası (md. 5/2-c).</li>
+            <li><strong>İşlem güvenliği ve kullanım (uygulama istatistikleri, çökme raporları):</strong> uygulama örneği kimliği, cihaz modeli, Android ve uygulama sürümü, ülke, kaba kullanım ölçümleri ve hata kayıtları (Google Firebase Analytics ve Crashlytics). Amaç: hataların giderilmesi ve uygulamanın iyileştirilmesi. Hukuki sebep: meşru menfaat (md. 5/2-f). Hesaba bağlanmaz; video ve yüz verisi içermez.</li>
+            <li><strong>Reklam (ücretsiz sürüm):</strong> reklam kimliği, cihaz bilgileri, yaklaşık konum (Google AdMob tarafından). Amaç: reklam gösterimi ve ölçümü. Hukuki sebep: kişiselleştirilmiş reklam için açık rıza (md. 5/1); kişiselleştirilmemiş reklam için meşru menfaat (md. 5/2-f).</li>
+            <li><strong>Satın almalar:</strong> Pro aboneliği Google Play üzerinden yapılır; ödeme bilgileri tarafımıza ulaşmaz, Pro hakkı cihazdaki Google Play kaydından doğrulanır.</li>
+        </ul>
+
+        <h2>Aktarım</h2>
+        <p>Kişisel veriler, hizmet sağlayıcımız Google LLC ve bağlı şirketlerine (Firebase, Google Play, AdMob) hizmetin sunulması amacıyla aktarılır. Bu sağlayıcıların sunucuları yurt dışında bulunabilir; aktarım KVKK md. 9 kapsamındaki güvencelerle (standart sözleşme ya da açık rıza) yapılır.</p>
+
+        <h2>Toplama yöntemi</h2>
+        <p>Veriler, uygulamayı kullanman sırasında elektronik ortamda; Google ile giriş, Firebase Analytics / Crashlytics ve AdMob altyapıları aracılığıyla otomatik yollarla toplanır.</p>
+
+        <h2>Hakların (KVKK md. 11)</h2>
+        <p>Kişisel verilerinin işlenip işlenmediğini öğrenme, bilgi talep etme, işleme amacını öğrenme, aktarıldığı üçüncü kişileri bilme, eksik ya da yanlış işlenmişse düzeltilmesini, silinmesini ya da yok edilmesini isteme, bu işlemlerin aktarılan kişilere bildirilmesini isteme, otomatik analiz sonucu aleyhine bir sonuca itiraz etme ve kanuna aykırı işleme nedeniyle zararın giderilmesini talep etme hakların vardır. Başvurularını <a href="mailto:byonthecode@gmail.com">byonthecode@gmail.com</a> adresine iletebilirsin; en geç 30 gün içinde yanıtlanır.</p>
+
+    </div>
+
+    <div class="content-container en-content">
+        <h1>Flou - KVKK Information Notice</h1>
+        <span class="date">Last updated: November 20, 2026</span>
+
+        <p>Information notice under Article 10 of the Turkish Personal Data Protection Law No. 6698 (KVKK).</p>
+
+        <h2>Data controller</h2>
+        <p>BYOnTheGo Software Studio · <a href="mailto:byonthecode@gmail.com">byonthecode@gmail.com</a></p>
+
+        <h2>Data we do not process</h2>
+        <p>Your videos and the faces in them (face images and the biometric-like vectors computed for face recognition) are processed only on your device, only while the analysis runs; they are never sent to us, recorded or kept. We therefore do not process special categories of personal data (biometric data).</p>
+
+        <h2>Data we process, purposes and legal bases</h2>
+        <ul>
+            <li><strong>Identity and contact (optional account):</strong> name, email, user ID, profile photo link. Purpose: creating and managing the account, linking Pro to it, support. Legal basis: performance of a contract (art. 5/2-c).</li>
+            <li><strong>Security and usage (app statistics, crash reports):</strong> app-instance ID, device model, Android and app version, country, coarse usage measurements and error logs (Google Firebase Analytics and Crashlytics). Purpose: fixing errors and improving the app. Legal basis: legitimate interest (art. 5/2-f). Not linked to the account; contains no video or face data.</li>
+            <li><strong>Ads (free version):</strong> advertising ID, device information, approximate location (by Google AdMob). Purpose: serving and measuring ads. Legal basis: explicit consent for personalised ads (art. 5/1); legitimate interest for non-personalised ads (art. 5/2-f).</li>
+            <li><strong>Purchases:</strong> Pro is bought through Google Play; payment details never reach us and Pro access is verified from the Google Play record on the device.</li>
+        </ul>
+
+        <h2>Transfers</h2>
+        <p>Personal data is transferred to our service provider Google LLC and its affiliates (Firebase, Google Play, AdMob) to provide the service. Their servers may be located abroad; transfers rely on the safeguards in KVKK art. 9 (standard contract or explicit consent).</p>
+
+        <h2>How data is collected</h2>
+        <p>Electronically and automatically while you use the app, through Google sign-in, Firebase Analytics / Crashlytics and AdMob.</p>
+
+        <h2>Your rights (KVKK art. 11)</h2>
+        <p>You can learn whether your data is processed, request information, learn the purpose, know the recipients, ask for correction, deletion or destruction, ask that these be notified to recipients, object to an adverse result of automated analysis and claim compensation for unlawful processing. Send requests to <a href="mailto:byonthecode@gmail.com">byonthecode@gmail.com</a>; we reply within 30 days.</p>
+
+    </div>
+
+    <footer>BYOnTheGo Software Studio &copy; 2026. Flou: Yüz Bulanıklaştırma / Face Blur</footer>
+    <script>
+function setLang(l) {
+  document.body.className = 'lang-' + l;
+  document.getElementById('lang-toggle').innerText = l === 'tr' ? 'EN' : 'TR';
+  document.documentElement.lang = l;
+  try { localStorage.setItem('flou-lang', l); } catch (e) {}
+}
+function toggleLanguage() { setLang(document.body.classList.contains('lang-tr') ? 'en' : 'tr'); }
+document.addEventListener('DOMContentLoaded', () => {
+  const q = new URLSearchParams(location.search).get('lang');
+  let saved = null; try { saved = localStorage.getItem('flou-lang'); } catch (e) {}
+  setLang(q === 'en' || q === 'tr' ? q : (saved || ((navigator.language || 'tr').startsWith('tr') ? 'tr' : 'en')));
+});
+</script>
+</body>
+</html>
