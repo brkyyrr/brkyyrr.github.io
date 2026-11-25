@@ -1,122 +1,182 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Flou - KVKK Information Notice | Flou</title>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap">
-    <style>
-* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Inter', sans-serif; }
-body { background-color: #080808; color: white; line-height: 1.7; }
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Flou legal information and privacy documents.">
+  <title>Flou – KVKK Aydınlatma Metni | Information Notice</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: Inter, Arial, sans-serif; }
+body { background: #080808; color: #fff; line-height: 1.72; }
 body.lang-tr .en-content { display: none !important; }
 body.lang-en .tr-content { display: none !important; }
 nav { padding: 20px 40px; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #1a1a1a; gap: 12px; }
-.logo { font-weight: 800; font-size: 1.5rem; text-decoration: none; color: white; display: flex; align-items: center; gap: 10px; }
+.logo { font-weight: 800; font-size: 1.5rem; text-decoration: none; color: #fff; display: flex; align-items: center; gap: 10px; }
 .logo img { width: 36px; height: 36px; border-radius: 10px; }
 .nav-right { display: flex; align-items: center; gap: 20px; }
-.nav-links a { color: #888; text-decoration: none; font-size: 0.9rem; margin-left: 16px; }
-.nav-links a:hover { color: white; }
-.lang-btn { background: #1a1a1a; border: 1px solid #333; color: white; padding: 6px 14px; border-radius: 50px; cursor: pointer; font-weight: 600; font-size: 0.8rem; }
-.lang-btn:hover { background: white; color: black; }
-.content-container { max-width: 800px; margin: 60px auto; padding: 0 20px; }
-h1 { font-size: 2.3rem; font-weight: 800; margin-bottom: 10px; color: #fff; }
-.date { color: #666; font-size: 0.9rem; margin-bottom: 30px; display: block; }
-h2 { font-size: 1.4rem; font-weight: 700; margin-top: 35px; margin-bottom: 15px; color: #9FE1CB; border-left: 3px solid #9FE1CB; padding-left: 15px; scroll-margin-top: 20px; }
-p { color: #ccc; margin-bottom: 18px; font-size: 1.02rem; }
-ul { margin-left: 25px; margin-bottom: 20px; color: #ccc; }
-li { margin-bottom: 10px; }
+.nav-links a { color: #999; text-decoration: none; font-size: .9rem; margin-left: 16px; }
+.nav-links a:hover { color: #fff; }
+.lang-btn { background: #1a1a1a; border: 1px solid #333; color: #fff; padding: 7px 14px; border-radius: 50px; cursor: pointer; font-weight: 600; font-size: .8rem; }
+.lang-btn:hover { background: #fff; color: #000; }
+.content-container { max-width: 850px; margin: 52px auto; padding: 0 22px; }
+h1 { font-size: 2.2rem; line-height: 1.25; font-weight: 800; margin-bottom: 10px; }
+.date { color: #777; font-size: .9rem; margin-bottom: 28px; display: block; }
+h2 { font-size: 1.35rem; line-height: 1.35; font-weight: 700; margin-top: 34px; margin-bottom: 13px; color: #9FE1CB; border-left: 3px solid #9FE1CB; padding-left: 14px; scroll-margin-top: 20px; }
+h3 { color: #fff; font-size: 1.05rem; margin: 22px 0 9px; }
+p { color: #d0d0d0; margin-bottom: 16px; font-size: 1rem; }
+ul, ol { margin: 0 0 19px 24px; color: #d0d0d0; }
+li { margin-bottom: 9px; padding-left: 3px; }
 li strong, p strong { color: #fff; }
 a { color: #9FE1CB; }
-.box { background: #111; border: 1px solid #222; border-radius: 16px; padding: 16px 20px; margin: 16px 0 24px; color: #ddd; }
-footer { text-align: center; padding: 40px 20px; border-top: 1px solid #1a1a1a; color: #555; font-size: 0.85rem; margin-top: 60px; }
-@media (max-width: 600px) { nav { padding: 16px 16px; flex-wrap: wrap; } .nav-links { display: none; } h1 { font-size: 1.8rem; } }
+.box { background: #111; border: 1px solid #292929; border-radius: 14px; padding: 16px 19px; margin: 16px 0 22px; color: #ddd; }
+.notice { background: #17140d; border: 1px solid #66552a; border-radius: 12px; padding: 14px 17px; margin: 18px 0 24px; color: #f0dfb1; }
+.notice strong { color: #fff1c7; }
+.small { color: #999; font-size: .9rem; }
+footer { text-align: center; padding: 34px 20px; border-top: 1px solid #1a1a1a; color: #666; font-size: .85rem; margin-top: 56px; }
+table { width: 100%; border-collapse: collapse; margin: 14px 0 22px; color: #ccc; font-size: .94rem; }
+th, td { text-align: left; vertical-align: top; padding: 11px 10px; border: 1px solid #303030; }
+th { color: #fff; background: #141414; }
+@media (max-width: 650px) { nav { padding: 15px 16px; flex-wrap: wrap; } .nav-links { display: none; } h1 { font-size: 1.75rem; } .content-container { margin: 34px auto; padding: 0 17px; } table { display: block; overflow-x: auto; } }
 </style>
 </head>
 <body class="lang-tr">
-    <nav>
-        <a href="privacy-policy.html" class="logo"><img src="icon.png" alt="">Flou</a>
-        <div class="nav-right">
-            <span class="nav-links tr-content"><a href="aydinlatma.html">Kullanım Koşulları</a><a href="privacy-policy.html">Gizlilik</a><a href="kvkk.html">KVKK</a></span>
-            <span class="nav-links en-content"><a href="aydinlatma.html">Terms</a><a href="privacy-policy.html">Privacy</a><a href="kvkk.html">KVKK</a></span>
-            <button class="lang-btn" id="lang-toggle" onclick="toggleLanguage()">EN</button>
-        </div>
-    </nav>
+<nav>
+  <a href="privacy-policy.html" class="logo"><img src="icon.png" alt="">Flou</a>
+  <div class="nav-right">
+    <span class="nav-links tr-content"><a href="aydinlatma.html">Kullanım Koşulları</a><a href="privacy-policy.html">Gizlilik</a><a href="kvkk.html">KVKK</a></span>
+    <span class="nav-links en-content"><a href="aydinlatma.html">Terms</a><a href="privacy-policy.html">Privacy</a><a href="kvkk.html">KVKK</a></span>
+    <button class="lang-btn" id="lang-toggle" type="button" onclick="toggleLanguage()">EN</button>
+  </div>
+</nav>
 
-    <div class="content-container tr-content">
-        <h1>Flou - KVKK Aydınlatma Metni</h1>
-        <span class="date">Son güncelleme: 20 Kasım 2026</span>
+<div class="content-container tr-content">
+  <h1>Flou – KVKK Aydınlatma Metni</h1>
+  <span class="date">Son güncelleme: 25 Kasım 2026</span>
+  <div class="box">Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun 10. maddesi uyarınca, Flou kullanılırken hizmet sağlayıcı tarafından işlenen kişisel veriler hakkında bilgi vermek amacıyla hazırlanmıştır. Bu bir açık rıza metni değildir. Açık rıza gereken işlemler için ayrıca ve özgür iradeye dayalı bir tercih alınır.</div>
 
-        <p>6698 sayılı Kişisel Verilerin Korunması Kanunu'nun 10. maddesi uyarınca hazırlanmıştır.</p>
+  <h2>1. Veri sorumlusu ve iletişim</h2>
+  <p><strong>Marka / uygulama:</strong> BYOnTheGo Software Studio – Flou</p>
+  <p><strong>Veri sorumlusu:</strong> Berkay Yürür</p>
+  <p><strong>E-posta:</strong> <a href="mailto:byonthecode@gmail.com">byonthecode@gmail.com</a></p>
+  <p>BYOnTheGo Software Studio, Berkay Yürür'ün uygulamalarını yayımladığı marka adıdır.</p>
 
-        <h2>Veri sorumlusu</h2>
-        <p>BYOnTheGo Software Studio · <a href="mailto:byonthecode@gmail.com">byonthecode@gmail.com</a></p>
+  <h2>2. Cihazında işlenen video ve yüz verileri</h2>
+  <p>Flou'da seçtiğin kaynak video, video kareleri, yüz görüntüleri, yüz konumları ve aynı kişiye ait yüzleri aynı video içinde eşleştirmek için oluşturulan geçici teknik temsiller, uygulamanın ilgili işlevi kapsamında cihazında işlenir. Bu içerikler Flou sunucularına yüklenmez; Firebase Analytics, Crashlytics veya AdMob'a gönderilmez; hizmet sağlayıcı tarafından görüntülenemez veya sunucuda saklanmaz. Eşleştirme için kullanılan geçici veriler analiz süresince cihaz belleğinde tutulur ve işlem tamamlandığında temizlenir. Dışa aktarılan video cihazındaki galeriye kaydedilir.</p>
+  <p>Yüz eşleştirme yalnızca aynı video içinde aynı kişiye ait görünümleri gruplamak için kullanılır; kişiyi adıyla tanımlamak, kimliğini doğrulamak ya da videolar arasında tanımak için kullanılmaz ve sonuçları cihazından çıkmaz. Bu açıklama, cihaz üzerindeki her işlemin kişisel veri mevzuatı dışında kaldığı anlamına gelmez.</p>
 
-        <h2>İşlenmeyen veriler</h2>
-        <p>Videoların ve içlerindeki yüzler (yüz görüntüleri ve yüz tanıma için hesaplanan biyometrik nitelikteki vektörler) yalnızca senin cihazında, işlem süresince işlenir; tarafımıza aktarılmaz, kaydedilmez ve saklanmaz. Bu nedenle özel nitelikli kişisel veri (biyometrik veri) tarafımızca işlenmemektedir.</p>
+  <h2>3. İşlenen kişisel veriler, amaçlar ve hukuki sebepler</h2>
+  <table>
+    <thead><tr><th>Veri grubu</th><th>İşleme amacı</th><th>Hukuki sebep / açıklama</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Hesap ve kimlik bilgileri</strong><br>Google hesabındaki ad, e-posta, profil fotoğrafı bağlantısı, Firebase kullanıcı kimliği</td><td>İsteğe bağlı hesabın oluşturulması ve yönetilmesi, oturum açma ve destek taleplerinin yanıtlanması</td><td>Hesap hizmetinin sunulması bakımından 6698 sayılı Kanun m.5/2-c; somut destek/uyuşmazlık süreçlerinde şartları varsa m.5/2-e veya m.5/2-f</td></tr>
+      <tr><td><strong>Uygulama ve cihaz verileri</strong><br>Uygulama örneği/kurulum tanımlayıcıları, cihaz modeli, işletim sistemi ve uygulama sürümü, hata ve çökme kayıtları, uygulama olayları</td><td>Uygulamanın çalışmasını sağlamak, güvenliği korumak, hataları tespit etmek, performansı izlemek ve hizmeti iyileştirmek</td><td>Çökme raporları ve hata teşhisi: güvenlik ve uygulamanın çalışması için gerekli ve ölçülü olduğu ölçüde m.5/2-f (meşru menfaat). Kullanım istatistikleri isteğe bağlıdır; Ayarlar &gt; Kullanım istatistikleri bölümünden istediğin zaman kapatabilirsin.</td></tr>
+      <tr><td><strong>Reklam verileri</strong><br>Reklam kimliği, cihaz/uygulama bilgileri, reklam gösterimi ve etkileşim bilgileri, yaklaşık konum veya IP'den türetilen bilgiler (SDK ve ayarlara bağlı olarak)</td><td>Ücretsiz sürümde reklam sunulması, reklam sıklığının ve performansının ölçülmesi, kişiselleştirme tercihinin uygulanması</td><td>Kişiselleştirilmiş reklam ve mevzuatın açık rıza gerektirdiği izleme işlemleri için açık rıza (m.5/1). Kişiselleştirilmemiş reklam, ücretsiz sürümün sunulabilmesi için m.5/2-f (meşru menfaat) kapsamında gösterilir.</td></tr>
+      <tr><td><strong>Satın alma ve abonelik bilgileri</strong><br>Ürün/abonelik türü, satın alma doğrulama bilgisi, abonelik durumu ve geçerlilik bilgisi</td><td>Pro hakkının doğrulanması, satın alma işleminin yönetilmesi ve destek</td><td>Satın alınan Pro hizmetinin sunulması için m.5/2-c; ilgili kayıtların tutulmasının hukuki yükümlülük veya bir hakkın korunması için gerekli olduğu ölçüde m.5/2-ç veya m.5/2-e</td></tr>
+      <tr><td><strong>Destek yazışmaları</strong><br>E-posta adresi, mesaj içeriği ve kullanıcının gönüllü olarak gönderdiği ekler</td><td>Talebin yanıtlanması, teknik destek ve olası uyuşmazlıkların yönetimi</td><td>Talebin niteliğine göre m.5/2-c, m.5/2-e veya m.5/2-f</td></tr>
+    </tbody>
+  </table>
+  <p>Bu veri grupları, kullanılan Google SDK'larının sürümüne göre küçük farklılıklar gösterebilir. Videolar, video kareleri ve yüz verileri bu veri gruplarının hiçbirine dahil değildir.</p>
 
-        <h2>İşlenen kişisel veriler, amaçlar ve hukuki sebepler</h2>
-        <ul>
-            <li><strong>Kimlik ve iletişim (isteğe bağlı hesap):</strong> ad, e-posta, kullanıcı kimliği, profil fotoğrafı bağlantısı. Amaç: hesabın oluşturulması ve yönetimi, Pro hakkının hesaba bağlanması, destek. Hukuki sebep: sözleşmenin kurulması ve ifası (md. 5/2-c).</li>
-            <li><strong>İşlem güvenliği ve kullanım (uygulama istatistikleri, çökme raporları):</strong> uygulama örneği kimliği, cihaz modeli, Android ve uygulama sürümü, ülke, kaba kullanım ölçümleri ve hata kayıtları (Google Firebase Analytics ve Crashlytics). Amaç: hataların giderilmesi ve uygulamanın iyileştirilmesi. Hukuki sebep: meşru menfaat (md. 5/2-f). Hesaba bağlanmaz; video ve yüz verisi içermez.</li>
-            <li><strong>Reklam (ücretsiz sürüm):</strong> reklam kimliği, cihaz bilgileri, yaklaşık konum (Google AdMob tarafından). Amaç: reklam gösterimi ve ölçümü. Hukuki sebep: kişiselleştirilmiş reklam için açık rıza (md. 5/1); kişiselleştirilmemiş reklam için meşru menfaat (md. 5/2-f).</li>
-            <li><strong>Satın almalar:</strong> Pro aboneliği Google Play üzerinden yapılır; ödeme bilgileri tarafımıza ulaşmaz, Pro hakkı cihazdaki Google Play kaydından doğrulanır.</li>
-        </ul>
+  <h2>4. Kişisel verilerin toplama yöntemi</h2>
+  <p>Hesap verileri Google ile giriş seçeneğini kullanmanla; satın alma/abonelik bilgileri Google Play Billing akışıyla; teknik ve kullanım verileri uygulamaya entegre edilen Firebase Analytics ve Crashlytics SDK'larıyla; reklam verileri ise ücretsiz sürümde kullanılan Google AdMob SDK'sı aracılığıyla elektronik ortamda otomatik olarak elde edilebilir. Destek verileri, bizimle e-posta yoluyla iletişime geçmen hâlinde doğrudan senden elde edilir.</p>
 
-        <h2>Aktarım</h2>
-        <p>Kişisel veriler, hizmet sağlayıcımız Google LLC ve bağlı şirketlerine (Firebase, Google Play, AdMob) hizmetin sunulması amacıyla aktarılır. Bu sağlayıcıların sunucuları yurt dışında bulunabilir; aktarım KVKK md. 9 kapsamındaki güvencelerle (standart sözleşme ya da açık rıza) yapılır.</p>
+  <h2>5. Verilerin aktarıldığı alıcılar ve aktarım amaçları</h2>
+  <p>Hizmetin sunulması ve işletilmesi için gerekli olduğu ölçüde kişisel veriler, Google LLC ve ilgili Google grup şirketlerinin sağladığı hizmetlere aktarılabilir: Firebase Authentication (Google ile giriş ve hesap), Firebase Analytics ve Crashlytics (analitik ve hata teşhisi), Google AdMob (reklam) ve Google Play (uygulama dağıtımı ve satın alma/abonelik). Bu hizmetlerin veri koruma rolleri, ilgili hizmetin şartlarına ve veri işleme faaliyetine göre değişebilir. Google'ın kendi amaçlarıyla veri işlediği durumlarda Google'ın kendi gizlilik açıklamaları da geçerlidir.</p>
 
-        <h2>Toplama yöntemi</h2>
-        <p>Veriler, uygulamayı kullanman sırasında elektronik ortamda; Google ile giriş, Firebase Analytics / Crashlytics ve AdMob altyapıları aracılığıyla otomatik yollarla toplanır.</p>
+  <h2>6. Yurt dışına aktarım</h2>
+  <p>Google hizmetleri, hizmete göre Türkiye dışındaki veri merkezlerinde veya küresel altyapıda veri işleyebilir. Örneğin Google, Firebase Authentication hizmetinin ABD'deki veri merkezlerinde çalıştığını; birçok diğer Firebase hizmetinin ise küresel Google altyapısında işlenebileceğini açıklamaktadır. Bu nedenle, ilgili hizmetlerin yapılandırmasına bağlı olarak kişisel verilerin yurt dışına aktarılması söz konusu olabilir.</p>
+  <p>Yurt dışına aktarım, 6698 sayılı Kanun'un 9. maddesine uygun olarak; aktarımın niteliğine göre yeterlilik kararı veya uygun güvencelere (örneğin Kurul tarafından yayımlanan standart sözleşme) dayanılarak yapılır. Standart sözleşme kullanılması hâlinde Kurul'a bildirim yükümlülüğü yerine getirilir.</p>
 
-        <h2>Hakların (KVKK md. 11)</h2>
-        <p>Kişisel verilerinin işlenip işlenmediğini öğrenme, bilgi talep etme, işleme amacını öğrenme, aktarıldığı üçüncü kişileri bilme, eksik ya da yanlış işlenmişse düzeltilmesini, silinmesini ya da yok edilmesini isteme, bu işlemlerin aktarılan kişilere bildirilmesini isteme, otomatik analiz sonucu aleyhine bir sonuca itiraz etme ve kanuna aykırı işleme nedeniyle zararın giderilmesini talep etme hakların vardır. Başvurularını <a href="mailto:byonthecode@gmail.com">byonthecode@gmail.com</a> adresine iletebilirsin; en geç 30 gün içinde yanıtlanır.</p>
+  <h2>7. Saklama süreleri</h2>
+  <ul>
+    <li>Kaynak video, yüz görüntüleri, yüz konumları ve geçici eşleştirme verileri Flou sunucularında tutulmaz. Geçici analiz verileri cihaz belleğinde işlem süresince bulunur; dışa aktarılan video kullanıcının cihazında kalır.</li>
+    <li>Hesap verileri, hesap aktif olduğu sürece tutulur; hesap silme talebi tamamlandığında, yasal saklama yükümlülüğü veya bir hakkın tesisi/kullanılması/korunması için gerekli istisnalar dışında silinir.</li>
+    <li>Teknik kayıtlar ve çökme raporları, güvenlik ve hata giderme amaçları için gerekli süre ve ilgili hizmetin yapılandırılmış saklama ayarlarıyla sınırlı tutulur.</li>
+    <li>Satın alma kayıtları ve muhasebe/işlem kayıtları, ilgili mevzuatın gerektirdiği süreler boyunca Google Play ve/veya ilgili hizmet sağlayıcılarca saklanabilir. Flou'nun eriştiği sınırlı doğrulama kayıtları da ilgili amaç ve yasal yükümlülük için gerekli süreyle sınırlıdır.</li>
+    <li>Destek yazışmaları, talebin sonuçlandırılması ve olası hukuki taleplerin yönetilmesi için gerekli süre boyunca saklanır.</li>
+  </ul>
 
-    </div>
+  <h2>8. Hakların ve başvuru yöntemi</h2>
+  <p>6698 sayılı Kanun'un 11. maddesi kapsamında; kişisel verilerinin işlenip işlenmediğini öğrenme, işlenmişse bilgi talep etme, işleme amacını ve amaca uygun kullanımı öğrenme, yurt içinde veya yurt dışında aktarıldığı üçüncü kişileri bilme, eksik/yanlış verilerin düzeltilmesini isteme, kanundaki şartlarla silme veya yok etme talebinde bulunma, düzeltme/silme işlemlerinin alıcılara bildirilmesini isteme, münhasıran otomatik analiz sonucu aleyhine bir sonuca itiraz etme ve kanuna aykırı işleme nedeniyle zararın giderilmesini talep etme haklarına sahipsin.</p>
+  <p>Başvurunu, kimliğini doğrulamamıza imkân verecek şekilde <a href="mailto:byonthecode@gmail.com">byonthecode@gmail.com</a> adresine iletebilirsin. Başvurunun Kanun ve Veri Sorumlusuna Başvuru Usul ve Esasları Hakkında Tebliğ'de öngörülen yöntemlerden biriyle yapılması gerekir. Başvurular, talebin niteliğine göre en kısa sürede ve en geç 30 gün içinde sonuçlandırılır. İşlemin ayrıca bir maliyet gerektirmesi hâlinde Kurul tarafından belirlenen tarife uygulanabilir.</p>
+  <p>GDPR'ın uygulanabildiği durumlarda GDPR kapsamındaki haklar ve denetim makamına şikâyet hakkı ayrıca <a href="privacy-policy.html">Gizlilik Politikası</a>'nda açıklanır.</p>
+</div>
 
-    <div class="content-container en-content">
-        <h1>Flou - KVKK Information Notice</h1>
-        <span class="date">Last updated: November 20, 2026</span>
 
-        <p>Information notice under Article 10 of the Turkish Personal Data Protection Law No. 6698 (KVKK).</p>
+<div class="content-container en-content">
+  <h1>Flou – Turkish KVKK Information Notice</h1>
+  <span class="date">Last updated: November 25, 2026</span>
+  <div class="box">This notice is provided under Article 10 of Turkish Personal Data Protection Law No. 6698 (KVKK) to explain personal data handled by the Flou service provider. It is an information notice, not a consent form. Where explicit consent is required, it is requested separately and freely.</div>
 
-        <h2>Data controller</h2>
-        <p>BYOnTheGo Software Studio · <a href="mailto:byonthecode@gmail.com">byonthecode@gmail.com</a></p>
+  <h2>1. Data controller and contact</h2>
+  <p><strong>Brand / app:</strong> BYOnTheGo Software Studio – Flou</p>
+  <p><strong>Data controller:</strong> Berkay Yürür</p>
+  <p><strong>Email:</strong> <a href="mailto:byonthecode@gmail.com">byonthecode@gmail.com</a></p>
+  <p>BYOnTheGo Software Studio is the brand name under which Berkay Yürür publishes apps.</p>
 
-        <h2>Data we do not process</h2>
-        <p>Your videos and the faces in them (face images and the biometric-like vectors computed for face recognition) are processed only on your device, only while the analysis runs; they are never sent to us, recorded or kept. We therefore do not process special categories of personal data (biometric data).</p>
+  <h2>2. Videos and face data processed on your device</h2>
+  <p>The source video you select, video frames, face images, face locations and temporary technical representations used to match appearances belonging to the same person within one video are processed on your device for the relevant app function. This content is not uploaded to Flou servers, is not sent to Firebase Analytics, Crashlytics or AdMob, and cannot be viewed or stored on the provider's servers. Temporary matching data remains in device memory during analysis and is cleared when processing ends. The exported video is saved to your device's gallery.</p>
+  <p>Face matching is used only to group appearances of the same person within one video; it is not used to identify people by name, verify their identity or recognise them across videos, and its results never leave your device. This does not mean that every on-device operation is outside data-protection law.</p>
 
-        <h2>Data we process, purposes and legal bases</h2>
-        <ul>
-            <li><strong>Identity and contact (optional account):</strong> name, email, user ID, profile photo link. Purpose: creating and managing the account, linking Pro to it, support. Legal basis: performance of a contract (art. 5/2-c).</li>
-            <li><strong>Security and usage (app statistics, crash reports):</strong> app-instance ID, device model, Android and app version, country, coarse usage measurements and error logs (Google Firebase Analytics and Crashlytics). Purpose: fixing errors and improving the app. Legal basis: legitimate interest (art. 5/2-f). Not linked to the account; contains no video or face data.</li>
-            <li><strong>Ads (free version):</strong> advertising ID, device information, approximate location (by Google AdMob). Purpose: serving and measuring ads. Legal basis: explicit consent for personalised ads (art. 5/1); legitimate interest for non-personalised ads (art. 5/2-f).</li>
-            <li><strong>Purchases:</strong> Pro is bought through Google Play; payment details never reach us and Pro access is verified from the Google Play record on the device.</li>
-        </ul>
+  <h2>3. Personal data, purposes and legal bases</h2>
+  <table>
+    <thead><tr><th>Data category</th><th>Purpose</th><th>Legal basis / explanation</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Account and identity data</strong><br>Name on Google account, email, profile photo link, Firebase user ID</td><td>Creating and managing an optional account, sign-in and responding to support requests</td><td>Article 5(2)(c) of KVKK where necessary to provide the account service; Article 5(2)(e) or 5(2)(f) where applicable to support or disputes</td></tr>
+      <tr><td><strong>App and device data</strong><br>App-instance/installation identifiers, device model, OS and app version, error and crash reports, app events</td><td>Operating and securing the app, detecting errors, monitoring performance and improving the service</td><td>Crash reports and diagnostics: Article 5(2)(f) legitimate interest, to the extent necessary and proportionate for security and keeping the app working. Usage statistics are optional; you can turn them off any time in Settings &gt; Usage statistics.</td></tr>
+      <tr><td><strong>Advertising data</strong><br>Advertising ID, device/app information, ad impressions and interactions, approximate location or IP-derived information depending on SDK settings</td><td>Serving ads in the free version, measuring ad frequency and performance, applying advertising preferences</td><td>Explicit consent (Article 5(1)) for personalised advertising and any tracking for which law requires consent. Non-personalised ads are shown to keep the free version available, under Article 5(2)(f) legitimate interest.</td></tr>
+      <tr><td><strong>Purchase and subscription data</strong><br>Product/subscription type, purchase verification information, subscription status and validity</td><td>Verifying Pro access, managing purchases and providing support</td><td>Article 5(2)(c) for providing the purchased Pro service; Article 5(2)(ç) or 5(2)(e) to the extent required for legal obligations or legal claims</td></tr>
+      <tr><td><strong>Support correspondence</strong><br>Email address, message content and attachments voluntarily sent by you</td><td>Responding to requests, technical support and handling potential disputes</td><td>Depending on the request, Article 5(2)(c), 5(2)(e) or 5(2)(f)</td></tr>
+    </tbody>
+  </table>
+  <p>These categories may vary slightly with the versions of the Google SDKs used. Videos, video frames and face data are not part of any of these categories.</p>
 
-        <h2>Transfers</h2>
-        <p>Personal data is transferred to our service provider Google LLC and its affiliates (Firebase, Google Play, AdMob) to provide the service. Their servers may be located abroad; transfers rely on the safeguards in KVKK art. 9 (standard contract or explicit consent).</p>
+  <h2>4. Collection methods</h2>
+  <p>Account data may be obtained when you choose Google sign-in; purchase/subscription data through Google Play Billing; technical and usage data automatically through Firebase Analytics and Crashlytics SDKs; and advertising data through Google AdMob in the free version. Support data is obtained directly from you when you contact us by email.</p>
 
-        <h2>How data is collected</h2>
-        <p>Electronically and automatically while you use the app, through Google sign-in, Firebase Analytics / Crashlytics and AdMob.</p>
+  <h2>5. Recipients and purposes of transfers</h2>
+  <p>To the extent necessary to provide and operate the service, personal data may be transferred to services provided by Google LLC and relevant Google group companies: Firebase Authentication (Google sign-in and accounts), Firebase Analytics and Crashlytics (analytics and diagnostics), Google AdMob (advertising), and Google Play (app distribution and purchases/subscriptions). The data-protection roles of these services may differ depending on the relevant service and processing activity. Google's own privacy notices also apply where Google processes data for its own purposes.</p>
 
-        <h2>Your rights (KVKK art. 11)</h2>
-        <p>You can learn whether your data is processed, request information, learn the purpose, know the recipients, ask for correction, deletion or destruction, ask that these be notified to recipients, object to an adverse result of automated analysis and claim compensation for unlawful processing. Send requests to <a href="mailto:byonthecode@gmail.com">byonthecode@gmail.com</a>; we reply within 30 days.</p>
+  <h2>6. International transfers</h2>
+  <p>Depending on the service, Google services may process data in data centres outside Türkiye or on global infrastructure. Google states, for example, that Firebase Authentication operates from data centres in the United States, while many other Firebase services may be processed on Google's global infrastructure. Accordingly, depending on the configuration of the relevant services, personal data may be transferred abroad.</p>
+  <p>Transfers abroad are carried out in accordance with Article 9 of KVKK, relying, depending on the transfer, on an adequacy decision or appropriate safeguards (for example, a standard contract published by the Turkish Personal Data Protection Board). Where a standard contract is used, the notification obligation to the Board is fulfilled.</p>
 
-    </div>
+  <h2>7. Retention</h2>
+  <ul>
+    <li>Source videos, face images, face locations and temporary matching data are not stored on Flou servers. Temporary analysis data remains in device memory while processing; exported videos remain on the user's device.</li>
+    <li>Account data is retained while the account is active and is deleted when an account deletion request is completed, except where retention is required by law or necessary for the establishment, exercise or defence of legal claims.</li>
+    <li>Technical logs and crash reports are retained only for the period needed for security and troubleshooting and in accordance with the retention settings configured for the relevant service.</li>
+    <li>Purchase, subscription and accounting records may be retained by Google Play and/or relevant service providers for periods required by applicable law. Limited verification records accessible to Flou are retained only as necessary for the relevant purpose and legal obligations.</li>
+    <li>Support correspondence is retained for as long as necessary to resolve the request and manage potential legal claims.</li>
+  </ul>
 
-    <footer>BYOnTheGo Software Studio &copy; 2026. Flou: Yüz Bulanıklaştırma / Face Blur</footer>
-    <script>
-function setLang(l) {
-  document.body.className = 'lang-' + l;
-  document.getElementById('lang-toggle').innerText = l === 'tr' ? 'EN' : 'TR';
-  document.documentElement.lang = l;
-  try { localStorage.setItem('flou-lang', l); } catch (e) {}
+  <h2>8. Your rights and how to apply</h2>
+  <p>Under Article 11 of KVKK, you may learn whether your personal data is processed; request information about processing; learn the purposes and whether data is used in accordance with those purposes; identify recipients in Türkiye or abroad; request correction of incomplete or inaccurate data; request deletion or destruction under the conditions in the Law; request notification of correction/deletion to recipients; object to a result against you arising solely from automated analysis; and claim compensation for damage caused by unlawful processing.</p>
+  <p>You may submit a request to <a href="mailto:byonthecode@gmail.com">byonthecode@gmail.com</a> in a way that allows us to verify your identity. Requests must follow the methods in the Law and the Communiqué on the Procedures and Principles of Application to the Data Controller. We respond as soon as possible and no later than 30 days, depending on the nature of the request. A fee set by the Board may apply if the response requires additional cost.</p>
+  <p>Where the GDPR applies, rights under the GDPR and the right to complain to a supervisory authority are explained separately in the <a href="privacy-policy.html">Privacy Policy</a>.</p>
+</div>
+
+<footer>BYOnTheGo Software Studio &copy; 2026. Flou: Yüz Bulanıklaştırma / Face Blur</footer>
+<script>
+function setLang(lang) {
+  document.body.className = 'lang-' + lang;
+  const button = document.getElementById('lang-toggle');
+  if (button) button.textContent = lang === 'tr' ? 'EN' : 'TR';
+  document.documentElement.lang = lang;
+  try { localStorage.setItem('flou-lang', lang); } catch (e) {}
 }
-function toggleLanguage() { setLang(document.body.classList.contains('lang-tr') ? 'en' : 'tr'); }
+function toggleLanguage() {
+  setLang(document.body.classList.contains('lang-tr') ? 'en' : 'tr');
+}
 document.addEventListener('DOMContentLoaded', () => {
-  const q = new URLSearchParams(location.search).get('lang');
-  let saved = null; try { saved = localStorage.getItem('flou-lang'); } catch (e) {}
-  setLang(q === 'en' || q === 'tr' ? q : (saved || ((navigator.language || 'tr').startsWith('tr') ? 'tr' : 'en')));
+  const queryLang = new URLSearchParams(location.search).get('lang');
+  let savedLang = null;
+  try { savedLang = localStorage.getItem('flou-lang'); } catch (e) {}
+  const browserLang = (navigator.language || 'tr').toLowerCase().startsWith('tr') ? 'tr' : 'en';
+  setLang(queryLang === 'tr' || queryLang === 'en' ? queryLang : (savedLang || browserLang));
 });
 </script>
 </body>
