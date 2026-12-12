@@ -27,7 +27,7 @@ InstaSafe Pro, Instagram takipçi ve takip edilen analizini **doğrudan tarayıc
 
 ## 🔒 Gizlilik ve Veri İşleme
 
-InstaSafe Pro, kullanıcı verilerini (isim, profil fotoğrafı) üçüncü taraf sunuculara göndermez. Sadece lisans doğrulama ve onay logları için güvenli altyapı üzerinden iletişim kurulur. Detaylı bilgi için [Gizlilik Politikamızı](https://brkyyrr.github.io/instasafe-privacy-policy.html) inceleyebilirsiniz.
+InstaSafe Pro, kullanıcı verilerini (isim, profil fotoğrafı) üçüncü taraf sunuculara göndermez. Sadece lisans doğrulama ve onay logları için güvenli altyapı üzerinden iletişim kurulur. Detaylı bilgi için [Gizlilik Politikamızı](https://brkyyrr.github.io/instasafe/instasafe-privacy-policy.html) inceleyebilirsiniz.
 
 ---
 
